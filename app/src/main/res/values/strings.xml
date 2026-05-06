@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">Tunisia Heritage Quest</string>
+    <string name="app_subtitle">Image Identification Game</string>
+
+    <!-- Category Selection Screen -->
+    <string name="select_category">Choose a Category</string>
+    <string name="category_roman">Roman Heritage</string>
+    <string name="category_islamic">Islamic Heritage</string>
+    <string name="category_punic">Punic &amp; Pre-Roman</string>
+    <string name="category_modern">Modern Heritage</string>
+    <string name="category_natural">Natural &amp; Mixed Sites</string>
+    <string name="category_cities">Cities</string>
+    <string name="coming_soon">Coming Soon</string>
+
+    <!-- Home Screen -->
+    <string name="home_title">Tunisia Heritage Quest</string>
+    <string name="home_subtitle">Identify the Monuments</string>
+    <string name="home_description">Test your knowledge of Tunisia\'s magnificent heritage. Identify monuments from images and earn points!</string>
+    <string name="select_difficulty">Choose Difficulty Level</string>
+    <string name="each_question_info">Each question: 15 seconds ⏱️\n10 questions per session</string>
+
+    <!-- Quiz Screen -->
+    <string name="question_progress">Question %d/%d</string>
+    <string name="score_label">Score: %d</string>
+    <string name="timer_label">⏱️ %d s</string>
+    <string name="submit_answer">Submit Answer</string>
+    <string name="next_question">Next Question</string>
+    <string name="see_results">See Results</string>
+    <string name="correct_answer">✓ Correct!</string>
+    <string name="incorrect_answer">✗ Incorrect\nCorrect answer: %s</string>
+
+    <!-- Result Screen -->
+    <string name="quiz_complete">Quiz Complete!</string>
+    <string name="your_score">Your Score</string>
+    <string name="play_again">Play Again</string>
+    <string name="exit">Exit</string>
+    <string name="thanks_for_playing">Thanks for playing!\n\nLearn more about Tunisia\'s magnificent heritage.</string>
+
+    <!-- Difficulty Levels -->
+    <string name="easy_mode">Easy Mode</string>
+    <string name="medium_mode">Medium Mode</string>
+    <string name="hard_mode">Hard Mode</string>
+    <string name="points_per_answer">%d points per correct answer</string>
+</resources>

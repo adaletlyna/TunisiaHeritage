@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Gold Temple Icon -->
+    <group
+        android:translateX="22"
+        android:translateY="22">
+
+        <!-- Pediment (Top Triangle) -->
+        <path
+            android:fillColor="#D4AF37"
+            android:pathData="M32,4 L64,24 L0,24 Z" />
+
+        <!-- Architrave (Horizontal bar below triangle) -->
+        <path
+            android:fillColor="#D4AF37"
+            android:pathData="M2,26 h60 v6 h-60 z" />
+
+        <!-- Columns -->
+        <path
+            android:fillColor="#D4AF37"
+            android:pathData="M8,34 h8 v24 h-8 z" />
+        <path
+            android:fillColor="#D4AF37"
+            android:pathData="M28,34 h8 v24 h-8 z" />
+        <path
+            android:fillColor="#D4AF37"
+            android:pathData="M48,34 h8 v24 h-8 z" />
+
+        <!-- Base -->
+        <path
+            android:fillColor="#D4AF37"
+            android:pathData="M0,60 h64 v4 h-64 z" />
+    </group>
+</vector>
